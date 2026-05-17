@@ -1,16 +1,15 @@
-## Hi there 👋
+## Austin Wyrick — LMW Labs
 
-<!--
-**LMW-Labs/LMW-Labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Operations and logistics manager with 15+ years in supply chain, 3PL, and multi-site inventory.
+I build tools to solve operational problems that don't have off-the-shelf solutions.
 
-Here are some ideas to get you started:
+**What I build:**
+- 🚛 Logistics & supply chain tools (TMS, inventory tracking, refurb workflows)
+- 🤖 AI-powered automation for time-consuming manual processes
+- 📊 Operational dashboards and KPI reporting infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Next.js · React · TypeScript · Supabase · Power BI · Vercel
+
+**Background:** Hub Manager @ Guitar Center / Music & Arts | Terminal Manager @ Lanter/GM 3PL
+
+📫 austinwyrick75@gmail.com | lmwlabs.dev
