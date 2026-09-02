@@ -16,6 +16,8 @@ Most of what I ship lands in someone's daily workflow the week it is done, so I 
 **Some of the work**
 
 - [vectrloadai-tms](https://github.com/LMW-Labs/vectrloadai-tms) - freight broker TMS, in production at two brokerages. Six vendor integrations, encrypted credential storage, five Claude-backed features with per-request cost logging.
+- [mastery-ai](https://github.com/LMW-Labs/mastery-ai) - multi-agent orchestrator. Enforced caps and gates, verified returns, JSONL audit trail. 98 tests that run with no network or credential.
+- [lmw-desktop-mcp](https://github.com/LMW-Labs/lmw-desktop-mcp) - remote MCP server over HTTPS. Bearer-token auth, path-traversal guards, refuses to start without a secret.
 - [inventory-app](https://github.com/LMW-Labs/inventory-app) - barcode cycle counting that replaced a failing Excel/VBA workbook
 - [gc-refurb-tracker](https://github.com/LMW-Labs/gc-refurb-tracker) - refurb request workflow across 11 hub locations
 - [himsportsgroup](https://github.com/LMW-Labs/himsportsgroup) - client site for a sports agency
