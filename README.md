@@ -1,21 +1,25 @@
-## Austin Wyrick — LMW Labs
+## Austin Wyrick
 
-Operations and logistics manager with 15+ years in supply chain, 3PL, and multi-site inventory.
-I build tools to solve operational problems that don't have off-the-shelf solutions.
+I build systems for operators and then put them in. Fifteen years running multi-site logistics (staffing, exception handling, audit trails, vendor coordination), then four years building the software that replaces the clipboard version of it.
 
-**What I build:**
-- 🚛 Logistics & supply chain tools (TMS, inventory tracking, refurb workflows)
-- 🤖 AI-powered automation for time-consuming manual processes
-- 📊 Operational dashboards and KPI reporting infrastructure
+Most of what I ship lands in someone's daily workflow the week it is done, so I do the implementation too: data onboarding, integration setup, and troubleshooting alongside the people using it.
 
-**Currently building:**
-🔧 VectrLoadAI (freight TMS), 
-   FaithFeed (faith-based content app) launched, 
-   Skill Position Pro (athlete film review) - Review engine to route training videos for Former NFL WR Shay Hodge through AI for analysis and categorization
-   H3 - Shay's platform scaled
+**What I work on**
 
-**Stack:** Next.js · React · TypeScript · Supabase · Power BI · Vercel
+- Freight and logistics platforms - TMS, carrier vetting, tracking, document workflows
+- Third-party API integration - OAuth, webhooks, pagination, rate limits, and whatever error shape each vendor decided on
+- PostgreSQL schema design - multi-tenancy, row-level security, audit logging
+- Internal tooling and reporting for operations teams that do not have a support org behind them
 
-**Background:** Hub Manager @ Guitar Center / Music & Arts | Terminal Manager @ Lanter/GM 3PL
+**Stack** TypeScript, Next.js, React, Python, PostgreSQL/Supabase, Google Cloud, Vercel
 
-📫 austinwyrick75@gmail.com | lmwlabs.dev
+**Some of the work**
+
+- [vectrloadai-tms](https://github.com/LMW-Labs/vectrloadai-tms) - freight broker TMS, in production at two brokerages. Six vendor integrations, encrypted credential storage, five Claude-backed features with per-request cost logging.
+- [inventory-app](https://github.com/LMW-Labs/inventory-app) - barcode cycle counting that replaced a failing Excel/VBA workbook
+- [gc-refurb-tracker](https://github.com/LMW-Labs/gc-refurb-tracker) - refurb request workflow across 11 hub locations
+- [himsportsgroup](https://github.com/LMW-Labs/himsportsgroup) - client site for a sports agency
+
+Day job is Hub Manager at Music and Arts / Guitar Center. Before that, terminal manager for a tier-1 automotive 3PL running two shifts.
+
+austinwyrick75@gmail.com | lmwlabs.dev
